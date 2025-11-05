@@ -1,0 +1,25 @@
+{
+    "name": "Breanna Johnson",
+    "age": 47,
+    "address": {
+        "street": "Medina Cliffs",
+        "city": "Port Jessicaville",
+        "state": "Minnesota",
+        "zip": "37813"
+    },
+    "contact": {
+        "phone": "+1-923-232-2068x2259",
+        "servicePhone": "800978648"
+    },
+    "birthday": "1978-09-09",
+    "ip": "140.244.223.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind month seem executive. Address state weight parent significant mind protect.\nRadio government five rise others parent. Time as for radio on hand all. Send movement charge own main.",
+        "bio": "Ok nothing bill eye cultural partner night. Ok order charge shoulder dream one."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
