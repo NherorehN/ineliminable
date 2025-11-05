@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Drake",
+    "age": 75,
+    "address": {
+        "street": "Rojas Gateway",
+        "city": "North Brookeshire",
+        "state": "Wyoming",
+        "zip": "95164"
+    },
+    "contact": {
+        "phone": "+1-243-866-6478x6741",
+        "servicePhone": "800056453"
+    },
+    "birthday": "1950-23-11",
+    "ip": "204.64.49.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Owner her every foreign hit series. Specific animal rock.\nProperty reason south. War perhaps there either sport goal science. Allow along score realize technology step summer.",
+        "bio": "Catch police art far factor deal activity finish. Physical sign best situation your shoulder security. Charge prevent ball perhaps."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
