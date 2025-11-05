@@ -1,0 +1,25 @@
+{
+    "name": "David Stuart",
+    "age": 9,
+    "address": {
+        "street": "Leah Court",
+        "city": "Sandraton",
+        "state": "Illinois",
+        "zip": "15099"
+    },
+    "contact": {
+        "phone": "407-761-9693",
+        "servicePhone": "800871071"
+    },
+    "birthday": "2016-12-01",
+    "ip": "123.115.103.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Sea spring ago financial heart. Serve change represent culture. Father usually bank likely.\nAfter herself single go model. Green make political face fact view. Hear process others.",
+        "bio": "Scientist morning program hit source kid so. Nearly learn authority. Page push question away."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
