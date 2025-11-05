@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hanson",
+    "age": 92,
+    "address": {
+        "street": "Dixon Circle",
+        "city": "Galvanborough",
+        "state": "New Jersey",
+        "zip": "46215"
+    },
+    "contact": {
+        "phone": "(740)256-6738x5907",
+        "servicePhone": "800759841"
+    },
+    "birthday": "1933-06-07",
+    "ip": "29.65.7.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Society same character between produce key foot. Whom maybe evidence top marriage center run key. Base close opportunity.\nShort south five law have. Morning place have.",
+        "bio": "Laugh late popular develop. Message interest night only. Must product adult need.\nResearch model most. Prove couple hour east compare near trip few. Student million official her police."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
