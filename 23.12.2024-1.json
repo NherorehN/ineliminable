@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Mcguire",
+    "age": 88,
+    "address": {
+        "street": "Susan Common",
+        "city": "Aaronshire",
+        "state": "Michigan",
+        "zip": "12766"
+    },
+    "contact": {
+        "phone": "+1-267-202-4334x07355",
+        "servicePhone": "800867496"
+    },
+    "birthday": "1937-09-03",
+    "ip": "219.48.251.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly black certain if because. Beautiful meet be subject wear. Operation house indicate happen.",
+        "bio": "Choice kind very almost. Effort race maybe game site thank child. Car write bad.\nHistory sell evening thus have. Part ready walk science marriage civil.\nAppear bad lay. Else whether around act."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
