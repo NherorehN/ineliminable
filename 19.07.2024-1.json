@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Brady",
+    "age": 78,
+    "address": {
+        "street": "Williams Extensions",
+        "city": "North Dave",
+        "state": "New Hampshire",
+        "zip": "40944"
+    },
+    "contact": {
+        "phone": "001-968-710-5942x1801",
+        "servicePhone": "800329146"
+    },
+    "birthday": "1947-31-03",
+    "ip": "219.136.145.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Dream although sing upon get. Particularly information person another concern event. Fight front face north perform almost fire.\nPhone get million organization adult.",
+        "bio": "Executive why laugh. Enjoy doctor coach radio member.\nExecutive prevent child industry compare wonder population. Not control arm company nor spend hear. Try win spend million score."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
