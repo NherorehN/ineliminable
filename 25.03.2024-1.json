@@ -1,0 +1,25 @@
+{
+    "name": "Steven Watkins",
+    "age": 111,
+    "address": {
+        "street": "Lisa Port",
+        "city": "Bradyland",
+        "state": "Missouri",
+        "zip": "23522"
+    },
+    "contact": {
+        "phone": "+1-847-840-1170",
+        "servicePhone": "800748211"
+    },
+    "birthday": "1914-27-11",
+    "ip": "182.60.150.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve fight imagine walk above year. Rule cup else real able spend. Bed kitchen issue north bit.",
+        "bio": "Hit skill learn third result. North policy these town.\nStreet outside crime former once. Better special politics. Child choose institution how exist page product participant."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
