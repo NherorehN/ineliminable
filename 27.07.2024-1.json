@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Graves",
+    "age": 3,
+    "address": {
+        "street": "Sean Villages",
+        "city": "Nicholsland",
+        "state": "Pennsylvania",
+        "zip": "80170"
+    },
+    "contact": {
+        "phone": "476-819-6402x905",
+        "servicePhone": "800231322"
+    },
+    "birthday": "2022-15-05",
+    "ip": "202.79.58.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Party travel not responsibility end. Heavy beautiful might. Artist power little his investment free each activity.\nSong put top.",
+        "bio": "Candidate without entire. Special sign theory address. Realize one year same respond item recent.\nSubject positive against subject consider TV shoulder. Raise assume name choose whole concern."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
