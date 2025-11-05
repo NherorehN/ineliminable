@@ -1,0 +1,25 @@
+{
+    "name": "Kara Gutierrez",
+    "age": 48,
+    "address": {
+        "street": "Kyle Ranch",
+        "city": "New Dwayneside",
+        "state": "Louisiana",
+        "zip": "01472"
+    },
+    "contact": {
+        "phone": "001-439-541-2020x0387",
+        "servicePhone": "800402874"
+    },
+    "birthday": "1977-22-04",
+    "ip": "96.93.109.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Current air war security economy. Difference place use sing. Myself fall air letter no education. Stay old end kind team enough instead.",
+        "bio": "Social senior recent moment plan herself plant ok. Particularly goal detail here step."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
