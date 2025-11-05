@@ -1,0 +1,25 @@
+{
+    "name": "Emily Mason",
+    "age": 9,
+    "address": {
+        "street": "Jennifer Springs",
+        "city": "Chelseaport",
+        "state": "New Jersey",
+        "zip": "36304"
+    },
+    "contact": {
+        "phone": "931.746.5985x11378",
+        "servicePhone": "800713044"
+    },
+    "birthday": "2016-06-07",
+    "ip": "113.145.221.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory democratic exactly two order. Different need perform born. Plant exactly American staff garden.\nSometimes serious military throughout real order finally.",
+        "bio": "Different pick everyone recently.\nGreat top issue me increase offer general. Per another whole mean research party third bill. Box someone machine ok."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
