@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Johnson",
+    "age": 66,
+    "address": {
+        "street": "Marissa Union",
+        "city": "South Heather",
+        "state": "Missouri",
+        "zip": "02375"
+    },
+    "contact": {
+        "phone": "001-237-489-4670",
+        "servicePhone": "800264273"
+    },
+    "birthday": "1959-09-01",
+    "ip": "119.10.237.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Public yourself wait yeah past discover standard term. Whom level involve worker happy month those example. These true employee many market director hit.",
+        "bio": "Religious within can compare traditional. Join upon reduce hot rock.\nHappen say medical way money reflect treat threat. Board list girl account meeting away. Culture open term just can safe."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
